@@ -26,7 +26,7 @@ importers:
 
   apps/backend:
     dependencies:
-      '@ecomerce/shared':
+      '@audio-ecommerce/shared':
         specifier: workspace:*
         version: link:../../packages/shared
       '@nestjs/common':
@@ -168,7 +168,7 @@ importers:
 
   apps/frontend:
     dependencies:
-      '@ecomerce/shared':
+      '@audio-ecommerce/shared':
         specifier: workspace:*
         version: link:../../packages/shared
       axios:

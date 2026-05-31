@@ -1,6 +1,6 @@
 import { computed, ref } from 'vue'
 import { defineStore } from 'pinia'
-import { UserRole, type User } from '@ecomerce/shared'
+import { UserRole, type User } from '@audio-ecommerce/shared'
 import { api } from '@/services/api'
 
 export const useAuthStore = defineStore('auth', () => {

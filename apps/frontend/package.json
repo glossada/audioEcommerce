@@ -1,5 +1,5 @@
 {
-  "name": "@ecomerce/frontend",
+  "name": "@audio-ecommerce/frontend",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -16,7 +16,7 @@
     "lint:eslint": "eslint . --fix --cache"
   },
   "dependencies": {
-    "@ecomerce/shared": "workspace:*",
+    "@audio-ecommerce/shared": "workspace:*",
     "axios": "^1.7.0",
     "pinia": "^3.0.4",
     "vue": "^3.5.32",
